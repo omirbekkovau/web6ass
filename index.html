@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Practice</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    #colorBox {
+      width: 200px;
+      height: 100px;
+      background-color: rgb(115, 109, 109);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 10px;
+      transition: all 0.3s ease;
+    }
+
+    ul {
+      margin-top: 10px;
+    }
+
+    button {
+      margin-top: 5px;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+
+    #hoverBox {
+      width: 200px;
+      height: 100px;
+      background-color: lightblue;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.3s ease;
+    }
+
+    #inputDisplay {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    #errorMsg {
+      color: red;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>JS Practice</h1>
+
+  <div class="section">
+    <p id="text">This is the original text.</p>
+    <button id="changeTextBtn">Change Text</button>
+  </div>
+
+  <div class="section">
+    <div id="colorBox">Box</div>
+    <button id="changeColorBtn">Change Color</button><br>
+    <button id="changeFontBtn">Change Font Size</button>
+  </div>
+
+  <div class="section">
+    <ul id="itemList">
+      <li>Item 1</li>
+    </ul>
+    <button id="addItemBtn">Add Item</button><br>
+    <button id="removeItemBtn">Remove Item</button>
+  </div>
+
+  <div class="section">
+    <div id="hoverBox">Hover over me</div>
+  </div>
+
+  <div class="section">
+    <input type="text" id="liveInput" placeholder="Type something..." />
+    <div id="inputDisplay">You typed: </div>
+  </div>
+
+  <div class="section">
+    <form id="userForm">
+      <label>
+        Name:<br>
+        <input type="text" id="nameField" />
+      </label><br><br>
+
+      <label>
+        Email:<br>
+        <input type="email" id="emailField" />
+      </label><br><br>
+
+      <label>
+        Password:<br>
+        <input type="password" id="passwordField" />
+      </label><br><br>
+
+      <button type="submit">Submit</button>
+      <div id="errorMsg"></div>
+    </form>
+  </div>
+
+   <div class="section">
+    <h2> To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter a task...">
+    <button id="addTaskBtn">Add Task</button>
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
